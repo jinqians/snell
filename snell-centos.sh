@@ -1664,7 +1664,7 @@ ROUTER_UDP_PORT=17392
 ROUTER_MARK=0x736e                             # "sn"
 ROUTER_TABLE=7391
 # 测试过的 sing-box 版本（它的配置格式在大版本之间会变，所以不追最新；可用环境变量换）
-ROUTER_SINGBOX_VERSION="${SNELL_ROUTER_SINGBOX_VERSION:-1.14.2}"
+ROUTER_SINGBOX_VERSION="${SNELL_ROUTER_SINGBOX_VERSION:-1.14.11}"
 GEOSITE_URL="https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set"
 GEOIP_URL="https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set"
 
