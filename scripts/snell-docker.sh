@@ -308,7 +308,8 @@ get_ip_country() {
     for api in "https://ipinfo.io/${target}/country" \
                "http://ip-api.com/line/${target}?fields=countryCode" \
                "https://ipwho.is/${target}?fields=country_code" \
-               "https://ipapi.co/${target}/country/"; do
+               "https://ipapi.co/${target}/country/" \
+               "https://api.ip2location.io/?ip=${target}"; do
         raw=$(curl -s --connect-timeout 5 --max-time 10 "$api" 2>/dev/null)
         result=$(echo "$raw" | tr -d ' \t\r\n')
         case "$result" in
